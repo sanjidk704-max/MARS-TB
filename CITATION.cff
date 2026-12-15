@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated MARS-TB manuscript and this repository."
+title: "MARS-TB: multi-scale vision-language and anatomical graph reasoning for tuberculosis detection"
+type: software
+version: 0.1.0
+abstract: "Research software, tests, reporting material, and submission files for an AI framework for tuberculosis detection from chest radiographs. Includes no trained weights or private datasets."
+authors:
+  - family-names: "Khan"
+    given-names: "Md Sanjid"
+  - family-names: "Rahman"
+    given-names: "MD Mizanur"
+  - family-names: "Bhavani"
+    given-names: "G. Durga"
+  - family-names: "Islam"
+    given-names: "Mazharul"
+  - family-names: "Mojumder"
+    given-names: "Ariful"
+repository-code: "https://github.com/sanjidk704-max/MARS-TB"
+keywords:
+  - tuberculosis
+  - chest radiography
+  - medical image classification
+  - evidential deep learning

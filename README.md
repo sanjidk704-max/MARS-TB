@@ -29,7 +29,7 @@ diagnose, screen, triage, or make treatment decisions for patients.
 | Tests | Unit and synthetic end-to-end tests in `tests/` |
 | Documentation | Installation, architecture, preprocessing, training, evaluation, and limitations in `docs/` |
 | Reporting | CLAIM 2024, TRIPOD+AI, consistency audits, and artifact inventory in `reporting/` |
-| Submission files | Manuscript, supplementary tables, and cover letter in `submission-materials/` |
+| Submission files | Manuscript and cover letter in `submission-materials/` |
 
 The supplied archive contains no trained weights, private datasets, historical split assignments, or model-generated
 prediction files. The public data sources remain subject to their own access terms. Reported manuscript metrics are
@@ -67,7 +67,7 @@ See [`AUTHORS.md`](AUTHORS.md) and [`CITATION.cff`](CITATION.cff) for the reposi
 
 ## Submission materials
 
-The supplied manuscript, supplementary tables, and cover letter are preserved in [`submission-materials/`](submission-materials/)
+The supplied manuscript and cover letter are preserved in [`submission-materials/`](submission-materials/)
 for the planned submission workflow. The documents are included as provided; the repository README intentionally does
 not identify a destination publication.
 
@@ -78,5 +78,5 @@ reserved; see [`docs/licensing_status.md`](docs/licensing_status.md). Dataset te
 
 ## Citation
 
-Use [`CITATION.cff`](CITATION.cff) when citing this repository. The manuscript and supplementary tables are available
-under `submission-materials/`.
+Use [`CITATION.cff`](CITATION.cff) when citing this repository. The manuscript is available under
+`submission-materials/`.
